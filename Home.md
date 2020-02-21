@@ -2,7 +2,7 @@
 | Date | Presenter | Presentation Title | 
 |---|---|---|
 |24/02/2020| Benjie | **Introduction to Causality** <br /> <ul> <li> Approaches to causality: probabilistic causality, counterfactuals, direct/mechanistic causation <li> Causal models: Rubin causal model (potential outcomes), Pearl's SCMs <li> Current perspectives</ul>|
-|03/03/2019| Benjie | **Causal Graphical Models** |
+|03/03/2020| Benjie | **Causal Graphical Models** |
 
 ## Potential Topics
 
